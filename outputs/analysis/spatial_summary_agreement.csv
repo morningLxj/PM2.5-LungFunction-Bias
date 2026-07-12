@@ -1,0 +1,4 @@
+﻿comparison,mean_difference_per_10,sd_difference_per_10
+Centroid point minus ADM2 area mean,0.15251176440971756,0.3363641058658398
+25-km buffer minus ADM2 area mean,0.11818631513201594,0.24174807047995997
+Population-weighted ADM2 mean minus ADM2 area mean,0.2814111124282705,0.305585245510344

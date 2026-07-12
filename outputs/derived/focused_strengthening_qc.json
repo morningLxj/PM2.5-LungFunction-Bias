@@ -1,0 +1,12 @@
+{
+  "primary_person_waves": 68398,
+  "primary_participants": 20636,
+  "primary_adm2_clusters": 125,
+  "bootstrap_draws_requested": 2000,
+  "bootstrap_draws_retained": 2000,
+  "incident_risk_intervals": 28690,
+  "incident_participants": 11870,
+  "incident_events": 3239,
+  "observation_weight_max_after_cap": 1.386681180079734,
+  "status": "PASS"
+}

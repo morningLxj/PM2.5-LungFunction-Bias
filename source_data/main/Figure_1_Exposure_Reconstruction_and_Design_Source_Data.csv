@@ -1,0 +1,7 @@
+﻿stage,description
+1  CHARLS,"2011, 2013, 2015,; and 2018 waves"
+2  Geographic support,126 source city labels; 125 GADM ADM2 units
+3  Environmental grids,"ChinaHighPM$_{2.5}$ primary; ACAG PM$_{2.5}$ external; O$_3$, NO$_2$, and ERA5-Land; 2008–2017; files verified"
+4  ADM2 reconstruction,Four ChinaHighPM$_{2.5}$ summaries; ACAG area mean; ERA5 area and population means
+5  Temporal window,Mean of three complete; calendar years preceding; each survey
+6  Longitudinal model,"Participant fixed effects; wave indicators; ADM2-clustered SE; 68,398 person-waves; 20,636 participants"

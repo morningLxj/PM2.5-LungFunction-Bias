@@ -1,0 +1,2 @@
+﻿model,exposure,cluster_level,clusters,repetitions,estimate,observed_t,wild_cluster_bootstrap_p
+Participant FE LPM with wave indicators,pm25_adm2_mean_presurvey_ma3_10,Province,28,999,0.010621796992688805,1.0238052845772336,0.323

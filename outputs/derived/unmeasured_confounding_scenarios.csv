@@ -1,0 +1,9 @@
+﻿product,assumed_equal_partial_r2_with_residual_exposure_and_outcome,worst_case_bias_toward_zero,bias_adjusted_estimate_toward_zero,cluster_df,assumption
+ChinaHighPM2.5 V4,0.01,0.0010962010755766274,0.009525595917112372,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ChinaHighPM2.5 V4,0.05,0.005595205254958554,0.005026591737730446,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ChinaHighPM2.5 V4,0.1,0.011497053874384038,0.0,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ChinaHighPM2.5 V4,0.2,0.024388934274732064,0.0,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ACAG V6.GL.03,0.01,0.0010654753806109462,0.021327346126064253,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ACAG V6.GL.03,0.05,0.0054383758431247806,0.016954445663550418,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ACAG V6.GL.03,0.1,0.011174800066922204,0.011218021439752994,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.
+ACAG V6.GL.03,0.2,0.023705330717173727,0.0,124,A single omitted time-varying factor has equal partial R2 with the residualized exposure and outcome and is aligned in the direction that reduces the estimate.

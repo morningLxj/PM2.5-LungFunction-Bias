@@ -1,0 +1,25 @@
+﻿panel,measure,value,value_2,value_3,unit
+A,Wave 1 missingness,33.12222670431626,24790.0,16579.0,percent; eligible rows; observed rows
+A,Wave 2 missingness,29.41318327974276,24880.0,17562.0,percent; eligible rows; observed rows
+A,Wave 3 missingness,21.226571570741413,24116.0,18997.0,percent; eligible rows; observed rows
+A,Wave 4 missingness,24.05884213856374,25288.0,19204.0,percent; eligible rows; observed rows
+B,baseline_rural_1,0.0760708661252086,-0.0044618738034473,,SMD before; SMD after
+B,baseline_adl_any_missing,-0.0942444021734334,0.0151016728094088,,SMD before; SMD after
+B,prior_observed_count,0.0953593685288996,-0.0064599401852196,,SMD before; SMD after
+B,baseline_poor_self_health_missing,-0.0958183287747356,0.0153262965980236,,SMD before; SMD after
+B,baseline_mobility7_missing,-0.0964427588474599,0.0151553033655801,,SMD before; SMD after
+B,baseline_smoking_<NA>,-0.0980084712172839,0.013243068319837,,SMD before; SMD after
+B,baseline_age_missing,-0.1013053059259523,0.0112277053193888,,SMD before; SMD after
+B,baseline_rbmi_missing,-0.1043702003464072,0.0038660867496576,,SMD before; SMD after
+B,lagged_outcome_observed,0.1569732143909122,0.008653390180087,,SMD before; SMD after
+B,lagged_adl_any_missing,-0.1913047623220755,-0.0136198031110057,,SMD before; SMD after
+B,lagged_mobility7_missing,-0.1927819418630975,-0.0136648715989164,,SMD before; SMD after
+B,lagged_poor_self_health_missing,-0.1950018272058411,-0.0130361972903493,,SMD before; SMD after
+C,minimum,0.03,,,probability
+C,P1,0.2554961294292437,,,probability
+C,median,0.7521498212729785,,,probability
+C,P99,0.950400816893788,,,probability
+C,maximum,0.99146125548618,,,probability
+D,minimum/P1,0.7631502931986305,,,stabilized weight
+D,mean,0.9921682427500416,,,stabilized weight
+D,maximum/P99,2.1401673353904527,,,stabilized weight

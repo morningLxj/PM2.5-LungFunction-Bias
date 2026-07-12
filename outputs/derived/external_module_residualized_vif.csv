@@ -1,0 +1,13 @@
+﻿pm25_product,term,vif_participant_and_wave_residualized,standardized_design_condition_number,person_waves,participants
+ChinaHighPM2.5 V4,pm25_adm2_mean_presurvey_ma3_10,1.3232453707637688,3.763123355989994,68398,20636
+ChinaHighPM2.5 V4,o3_adm2_mean_presurvey_ma3_10,1.508494728613045,3.763123355989994,68398,20636
+ChinaHighPM2.5 V4,no2_adm2_mean_presurvey_ma3_10,1.370627126867982,3.763123355989994,68398,20636
+ChinaHighPM2.5 V4,era5land_population_temperature_2m_c_presurvey_ma3,3.2474337841701804,3.763123355989994,68398,20636
+ChinaHighPM2.5 V4,era5land_population_relative_humidity_pct_presurvey_ma3,3.1692689920352013,3.763123355989994,68398,20636
+ChinaHighPM2.5 V4,era5land_population_precipitation_mm_year_presurvey_ma3,1.8812088565236198,3.763123355989994,68398,20636
+ACAG V6.GL.03,pm25_acag_v6gl03_adm2_mean_presurvey_ma3_10,1.1100977234326392,3.7604498649373017,68398,20636
+ACAG V6.GL.03,o3_adm2_mean_presurvey_ma3_10,1.407270218929942,3.7604498649373017,68398,20636
+ACAG V6.GL.03,no2_adm2_mean_presurvey_ma3_10,1.302147206574457,3.7604498649373017,68398,20636
+ACAG V6.GL.03,era5land_population_temperature_2m_c_presurvey_ma3,3.2900662562079193,3.7604498649373017,68398,20636
+ACAG V6.GL.03,era5land_population_relative_humidity_pct_presurvey_ma3,3.134325561553771,3.7604498649373017,68398,20636
+ACAG V6.GL.03,era5land_population_precipitation_mm_year_presurvey_ma3,1.798304195367405,3.7604498649373017,68398,20636

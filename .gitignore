@@ -1,0 +1,48 @@
+# Restricted and local study data
+private/
+private_outputs/
+CLEAN_FINAL/
+EXTERNAL_DATA_UPGRADE_20260711/
+CHAP_O3/
+NO2/
+Annual-selected/
+
+# Participant-level and statistical-package files
+*.dta
+*.sav
+*.sas7bdat
+*.por
+*.zsav
+*analysis_ready*.csv
+*analysis_upgrade*.csv
+*participant*.csv
+*person_wave*.csv
+
+# Large environmental source files
+*.nc
+*.nc4
+*.h5
+*.hdf
+*.hdf5
+*.tif
+*.tiff
+*.grib
+*.grib2
+
+# Credentials and local configuration
+.env
+.cdsapirc
+cdsapirc
+*.key
+*.pem
+
+# Generated files
+reproduced_figures/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+

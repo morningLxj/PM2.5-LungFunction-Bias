@@ -1,0 +1,12 @@
+{
+  "enriched_weighting_rows": 68398,
+  "enriched_weight_min": 0.7631502931986305,
+  "enriched_weight_max": 2.1401673353904527,
+  "max_abs_smd_before": 0.1950018272058411,
+  "max_abs_smd_after": 0.026950327356555275,
+  "transition_models": 4,
+  "mnar_scenarios": 14,
+  "measurement_error_scenarios": 12,
+  "unmeasured_confounding_scenarios": 8,
+  "status": "PASS"
+}

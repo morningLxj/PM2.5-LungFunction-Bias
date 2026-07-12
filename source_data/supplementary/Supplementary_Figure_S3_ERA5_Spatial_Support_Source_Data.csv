@@ -1,0 +1,4 @@
+﻿comparison,n,raw_pearson_r,adm2_and_wave_residual_pearson_r,mean_right_minus_left,sd_right_minus_left,variable,standardized_mean_difference
+Temperature: ERA5 population vs area,500,0.9905400564343488,0.9919748269396907,0.5263529450444533,0.7286502541497296,Temperature,0.7223670643725508
+Relative humidity: ERA5 population vs area,500,0.9943593856414528,0.9895321708936388,-0.5219936983396619,1.1373026913743265,Relative humidity,-0.45897517195609566
+Precipitation: ERA5 population vs area,500,0.9962958708945546,0.9947151724034224,-32.74659201026797,45.70686797615526,Precipitation,-0.7164479532343254

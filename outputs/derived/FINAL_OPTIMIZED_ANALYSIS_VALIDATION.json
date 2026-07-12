@@ -1,0 +1,12 @@
+{
+  "status": "PASS WITH SCIENTIFIC CAVEATS",
+  "hard_failures": [],
+  "warnings": [],
+  "main_docx_tables": 2,
+  "supplement_docx_tables": 7,
+  "data_integrity_score": 8.8,
+  "robustness_assessment_completeness_score": 8.8,
+  "health_effect_robustness_score": 5.6,
+  "causal_identification_score": 5.0,
+  "methodological_claim_fit_score": 8.8
+}
