@@ -444,12 +444,15 @@ def classical_measurement_error_scenarios() -> pd.DataFrame:
                 {
                     "product": row["product"],
                     "assumed_classical_reliability_ratio": reliability,
-                    "corrected_estimate_per_10ugm3": row["estimate_per_10ugm3"] / reliability,
-                    "corrected_ci_low": row["ci_low_per_10ugm3"] / reliability,
-                    "corrected_ci_high": row["ci_high_per_10ugm3"] / reliability,
+                    "rescaled_estimate_per_10ugm3": row["estimate_per_10ugm3"] / reliability,
+                    "rescaled_ci_low": row["ci_low_per_10ugm3"] / reliability,
+                    "rescaled_ci_high": row["ci_high_per_10ugm3"] / reliability,
                     "assumption": (
                         "Classical nondifferential exposure error with a prespecified reliability ratio; "
-                        "does not address Berkson, correlated, spatially structured, or differential error."
+                        "coefficient rescaling under a simple attenuation assumption; the reliability ratio "
+                        "is not validation-estimated and no reliability-ratio uncertainty is included. This "
+                        "does not address Berkson, correlated, spatially structured, or differential error and "
+                        "is not a measurement-error correction."
                     ),
                 }
             )
@@ -481,9 +484,9 @@ def unmeasured_confounding_sensitivity() -> tuple[pd.DataFrame, pd.DataFrame]:
                 "partial_r2_exposure_outcome_given_model": partial_r2,
                 "equal_strength_robustness_value_to_zero": robustness_value,
                 "interpretation": (
-                    "Descriptive Cinelli-Hazlett-style linear omitted-variable calibration using the "
-                    "ADM2-cluster t statistic. The binary outcome, clustered exposure, and fixed-effects "
-                    "design limit direct causal interpretation."
+                    "Heuristic equal-strength omitted-variable calibration using the ADM2-cluster t statistic. "
+                    "This is not a formal partial-R2 robustness value for a clustered binary fixed-effects "
+                    "design and should not be interpreted causally."
                 ),
             }
         )
@@ -562,12 +565,12 @@ def write_summary(
     for product, frame in measurement_error.groupby("product", sort=False):
         low = frame.loc[frame["assumed_classical_reliability_ratio"].eq(0.5)].iloc[0]
         lines.append(
-            f"- {product}: at an assumed reliability ratio of 0.50, the corrected coefficient is {low['corrected_estimate_per_10ugm3']:.4f} ({low['corrected_ci_low']:.4f}, {low['corrected_ci_high']:.4f}). The interval remains scaled from the observed estimate and does not resolve nonclassical error."
+            f"- {product}: at a fixed reliability-ratio scenario of 0.50, the coefficient rescaled under a simple attenuation assumption is {low['rescaled_estimate_per_10ugm3']:.4f} ({low['rescaled_ci_low']:.4f}, {low['rescaled_ci_high']:.4f}). This is not a measurement-error correction and does not resolve nonclassical error."
         )
     lines.extend(["", "## Unmeasured time-varying confounding calibration", ""])
     for _, row in confounding_thresholds.iterrows():
         lines.append(
-            f"- {row['product']}: equal-strength robustness value to reduce the coefficient to zero "
+            f"- {row['product']}: heuristic equal-strength cluster-t calibration to reduce the coefficient to zero "
             f"was {row['equal_strength_robustness_value_to_zero']:.3f}; an omitted factor would need "
             f"approximately this partial R2 with both residual exposure and outcome under the stated "
             f"linear worst-case calibration."

@@ -459,11 +459,11 @@ def supplementary_figure_s6() -> tuple[plt.Figure, pd.DataFrame]:
 
     ax = axes[1]
     for yi, (_, r), color in zip(y, measurement.iterrows(), colors):
-        forest_point(ax, yi, r["corrected_estimate_per_10ugm3"], r["corrected_ci_low"], r["corrected_ci_high"], color)
+        forest_point(ax, yi, r["rescaled_estimate_per_10ugm3"], r["rescaled_ci_low"], r["rescaled_ci_high"], color)
     ax.set_yticks(y)
     ax.set_yticklabels(labels)
     ax.set_title("B  Classical-error scenario\n(reliability ratio 0.50)", loc="left")
-    style_forest_axis(ax, "Corrected coefficient per 10 μg/m³", (-0.025, 0.09))
+    style_forest_axis(ax, "Coefficient rescaled under attenuation scenario", (-0.025, 0.09))
 
     ax = axes[2]
     ax.barh(y, confounding["equal_strength_robustness_value_to_zero"], color=colors, height=0.45)
@@ -472,7 +472,7 @@ def supplementary_figure_s6() -> tuple[plt.Figure, pd.DataFrame]:
     ax.set_yticks(y)
     ax.set_yticklabels(labels)
     ax.set_xlim(0, 0.225)
-    ax.set_xlabel("Equal-strength robustness value")
+    ax.set_xlabel("Heuristic equal-strength calibration")
     ax.set_title("C  Omitted-confounder\ncalibration", loc="left")
     ax.grid(axis="x", color=LIGHT_GRAY, linewidth=0.6)
     ax.tick_params(axis="y", length=0)
@@ -483,9 +483,9 @@ def supplementary_figure_s6() -> tuple[plt.Figure, pd.DataFrame]:
     for _, r in tipping.iterrows():
         rows.append({"panel": "A", "product": r["product"], "metric": "MNAR tipping OR per residual IQR", "value": r["odds_ratio_per_residual_iqr_at_zero_coefficient"], "ci_low": np.nan, "ci_high": np.nan})
     for _, r in measurement.iterrows():
-        rows.append({"panel": "B", "product": r["product"], "metric": "Classical-error corrected coefficient; reliability 0.50", "value": r["corrected_estimate_per_10ugm3"], "ci_low": r["corrected_ci_low"], "ci_high": r["corrected_ci_high"]})
+        rows.append({"panel": "B", "product": r["product"], "metric": "Coefficient rescaled under simple attenuation assumption; reliability 0.50", "value": r["rescaled_estimate_per_10ugm3"], "ci_low": r["rescaled_ci_low"], "ci_high": r["rescaled_ci_high"]})
     for _, r in confounding.iterrows():
-        rows.append({"panel": "C", "product": r["product"], "metric": "Equal-strength robustness value to zero", "value": r["equal_strength_robustness_value_to_zero"], "ci_low": np.nan, "ci_high": np.nan})
+        rows.append({"panel": "C", "product": r["product"], "metric": "Heuristic equal-strength cluster-t calibration to zero", "value": r["equal_strength_robustness_value_to_zero"], "ci_low": np.nan, "ci_high": np.nan})
     return fig, pd.DataFrame(rows)
 
 
@@ -533,7 +533,7 @@ def write_legends() -> None:
 
 **Supplementary Figure S5. Outcome-observation weighting and adjacent-wave ADL transitions.** Points are product-specific probability differences per 10 μg/m³ higher pre-survey PM₂.₅; bars are 95% confidence intervals. Transition models distinguish adjacent-wave ADL onset among participants without limitation at the origin wave and persistence among participants with limitation at the origin wave.
 
-**Supplementary Figure S6. Quantitative bias and assumption-sensitivity boundaries.** Panel A shows differential-MNAR outcome-observation odds ratios per residual exposure IQR at which the MAR-based pseudo-outcome coefficient crosses zero. Panel B shows classical-error coefficients under an assumed reliability ratio of 0.50. Panel C shows equal-strength omitted-confounder robustness values to zero. These are sensitivity boundaries, not corrected causal estimates.
+**Supplementary Figure S6. Quantitative bias and assumption-sensitivity boundaries.** Panel A shows assumed shifts in the odds of ADL limitation among missing records per residual exposure IQR at which the MAR-based pseudo-outcome coefficient crosses zero. Panel B shows coefficients rescaled under a simple attenuation assumption with a fixed reliability ratio of 0.50. Panel C shows heuristic equal-strength cluster-t omitted-confounder calibrations to zero. These deterministic sensitivity boundaries omit sensitivity-parameter uncertainty and are neither measurement-error corrections nor causal robustness values.
 """
     (OUT / "Figure_Legends.md").write_text(text, encoding="utf-8")
 

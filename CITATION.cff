@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite the associated manuscript and this software archive."
 title: "Code for city-level PM2.5 exposure products, model specification, and ADL limitation in CHARLS"
 type: software
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-07-12
 authors:
   - family-names: Li
@@ -13,6 +13,5 @@ authors:
     given-names: Xin
   - family-names: Cai
     given-names: Yinxin
-repository-code: "https://github.com/morningLxj/PM2.5-LungFunction-Bias"
+repository-code: "https://github.com/morningLxj/CHARLS-PM25-ADL-Exposure-Products"
 license: MIT
-
